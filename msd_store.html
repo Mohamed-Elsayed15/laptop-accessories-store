@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#102b4e">
+<title>MSD Store | Computer Accessories</title>
+<style>
+:root{--blue:#1769d2;--navy:#102b4e;--green:#16834a;--ink:#172536;--muted:#718096;--line:#e4eaf1;--bg:#f5f7fa;--white:#fff;--shadow:0 8px 24px #19324d0c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.container{width:min(1160px,calc(100% - 36px));margin:auto}.topbar{background:var(--navy);color:#dce8f6;padding:9px 0;font-size:12px}.topbar .container,.header-row,.nav-row,.section-head,.cart-line,.summary-line,.footer-row{display:flex;align-items:center;justify-content:space-between;gap:16px}.header{background:#fff;border-bottom:1px solid var(--line)}.header-row{padding:17px 0;flex-wrap:wrap}.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}.logo{height:43px;width:43px;background:var(--blue);color:#fff;border-radius:11px;display:grid;place-items:center;font-size:23px;font-weight:900}.brand strong{font-size:21px;letter-spacing:-.8px}.brand strong span{color:var(--blue)}.brand small{display:block;color:var(--muted);font-size:11px}.nav-row{padding:0 0 13px;justify-content:flex-start;gap:26px}.nav-row a{font-size:13px;font-weight:650;text-decoration:none;color:#526174}.nav-row a:hover{color:var(--blue)}.user-chip{font-size:12px;color:#526174;background:#f4f7fb;padding:9px 12px;border-radius:30px}.hero{margin:22px auto 0;background:#eaf3ff;border-radius:17px;padding:36px 40px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden;color:#142b48}.eyebrow{color:var(--blue);font-weight:800;font-size:11px;letter-spacing:1.5px}.hero h1{font-size:clamp(27px,4vw,42px);line-height:1.12;letter-spacing:-1.3px;margin:10px 0}.hero p{color:#52647b;max-width:520px;margin:0 0 20px}.hero-art{font-size:clamp(48px,8vw,88px);white-space:nowrap}.btn{border:0;border-radius:8px;padding:11px 16px;font-size:13px;font-weight:750;transition:.18s}.btn-primary{background:var(--blue);color:white}.btn-primary:hover{background:#1058b6;transform:translateY(-1px)}.btn-light{background:#fff;border:1px solid var(--line);color:var(--ink)}.btn:disabled{opacity:.45;cursor:not-allowed;transform:none}.benefits{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px auto 32px}.benefit{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px;box-shadow:var(--shadow)}.benefit b{display:block;font-size:13px;margin-top:4px}.benefit span{font-size:12px;color:var(--muted)}section{scroll-margin-top:20px;margin:30px 0}.section-head{margin-bottom:15px;align-items:end}.section-head h2{font-size:21px;letter-spacing:-.5px;margin:0}.section-head p{font-size:12px;color:var(--muted);margin:4px 0 0}.pill{font-size:10px;font-weight:800;letter-spacing:.5px;color:var(--blue);background:#eaf3ff;padding:6px 9px;border-radius:5px}.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 15px}.filter{border:1px solid var(--line);background:#fff;border-radius:7px;padding:8px 13px;font-size:12px;font-weight:700;color:#5b6878}.filter.active{background:var(--blue);border-color:var(--blue);color:white}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.product{background:white;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);min-width:0}.product-art{height:145px;display:grid;place-items:center;background:linear-gradient(140deg,#f0f5fb,#e6effb);font-size:63px;position:relative}.product-art .pill{position:absolute;top:10px;left:10px}.product-body{padding:14px}.product h3{font-size:14px;line-height:1.35;margin:0;min-height:38px}.desc{font-size:11px;color:var(--muted);margin:5px 0 12px}.price{font-size:19px;font-weight:850;letter-spacing:-.4px}.stock{font-size:11px;color:var(--green);margin:3px 0 12px}.stock.low{color:#b66b12}.product .btn{width:100%}.panel{background:#fff;border:1px solid var(--line);border-radius:13px;padding:19px;box-shadow:var(--shadow)}.checkout-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.panel h3{font-size:15px;margin:0 0 15px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field-wrap{display:flex;flex-direction:column;gap:5px}.field-wrap.full{grid-column:1/-1}.field-wrap label{font-size:11px;font-weight:750;color:#526174}.field{width:100%;padding:11px 12px;border:1px solid #dce4ed;border-radius:8px;background:#fff;color:var(--ink);outline:none;font-size:13px}.field:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769d21a}textarea.field{resize:vertical}.cart-items{display:grid;gap:12px}.cart-empty{padding:30px 5px;text-align:center;color:var(--muted);font-size:13px}.cart-line{align-items:center;border-bottom:1px solid var(--line);padding-bottom:11px}.cart-line:last-child{border:0;padding:0}.cart-line b{font-size:12px;display:block}.cart-line small{font-size:11px;color:var(--muted)}.qty{display:flex;align-items:center;gap:7px}.qty button{width:27px;height:27px;border:1px solid var(--line);background:#f8fafc;border-radius:6px}.remove{border:0;background:none;color:#d34b4b;font-size:18px}.summary{border-top:1px solid var(--line);padding-top:13px;margin-top:14px}.summary-line{font-size:13px;margin:8px 0}.summary-line.total{font-weight:850;font-size:17px}.muted{color:var(--muted)}.shipping-note{background:#f1f6fc;border-radius:8px;padding:11px;font-size:11px;color:#53677e;margin:13px 0}.message{font-size:12px;margin-top:9px;min-height:18px}.orders-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.receipt{border:1px dashed #cbd6e2;background:#f9fbfd;border-radius:9px;padding:17px}.receipt-head{display:flex;justify-content:space-between;gap:10px}.receipt hr{border:0;border-top:1px dashed #d3dce6;margin:13px 0}.receipt-row{display:flex;justify-content:space-between;gap:12px;font-size:12px;margin:7px 0}.history-item{width:100%;display:flex;justify-content:space-between;align-items:center;text-align:left;background:#f5f8fc;border:0;border-radius:8px;padding:12px;margin:7px 0;color:var(--ink)}.history-item small{display:block;color:var(--muted);font-size:11px}.history-item b{font-size:12px}.status{color:var(--green);font-size:11px}.footer{background:var(--navy);color:#dce8f6;margin-top:40px;padding:25px 0;font-size:12px}.footer-row{flex-wrap:wrap}.footer strong{font-size:17px}.footer small{color:#9eb2ca}.toast{position:fixed;right:18px;bottom:18px;background:#102b4e;color:white;padding:12px 17px;border-radius:9px;box-shadow:0 8px 30px #0002;font-size:13px;opacity:0;transform:translateY(10px);pointer-events:none;transition:.2s;z-index:5}.toast.show{opacity:1;transform:translateY(0)}@media(max-width:850px){.products{grid-template-columns:repeat(3,1fr)}}@media(max-width:650px){.container{width:min(100% - 24px,560px)}.header-row{gap:10px}.user-chip{width:100%;text-align:center}.nav-row{gap:17px;overflow:auto}.hero{padding:25px 20px}.hero-art{font-size:48px}.benefits{gap:7px}.benefit{padding:10px}.benefit span{font-size:10px}.products{grid-template-columns:repeat(2,1fr);gap:9px}.product-art{height:115px;font-size:49px}.product-body{padding:11px}.checkout-grid,.orders-grid{grid-template-columns:1fr}.panel{padding:15px}.section-head h2{font-size:19px}}@media(max-width:390px){.hero-art{display:none}.form-grid{grid-template-columns:1fr}.field-wrap.full{grid-column:auto}.benefit{padding:8px}.benefit b{font-size:11px}}
+@media print{body{background:white}.topbar,.header,.hero,.benefits,section:not(#orders),.footer,#printInvoiceBtn,.orders-grid>div:nth-child(2){display:none!important}#orders{display:block!important;margin:0}.container{width:100%}.panel{box-shadow:none;border:0;padding:0}.receipt{border:0;background:white}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container"><span>⚡ MSD STORE — Tech essentials for your everyday setup</span><span>Delivery across Egypt</span></div></div>
+<header class="header">
+ <div class="container">
+  <div class="header-row">
+   <a class="brand" href="#"><div class="logo">M</div><div><strong>MSD <span>STORE</span></strong><small>Accessories for your workspace</small></div></a>
+   <div class="user-chip">👤 <b id="userLabel">Guest</b> &nbsp; | &nbsp; 📍 <span id="locationLabel">Not selected</span></div>
+  </div>
+  <nav class="nav-row"><a href="#products">Products</a><a href="#checkout">Checkout & Shipping</a><a href="#orders">Invoices & My Orders</a></nav>
+ </div>
+</header>
+<main class="container">
+ <div class="hero">
+  <div><div class="eyebrow">UPGRADE YOUR WORKSPACE</div><h1>Better tools.<br>Better productivity.</h1><p>Discover practical accessories for your laptop, office, study desk and everyday setup.</p><button class="btn btn-primary" onclick="document.querySelector('#products').scrollIntoView()">Explore products →</button></div>
+  <div class="hero-art" aria-hidden="true">💻 🖱️</div>
+ </div>
+ <div class="benefits"><div class="benefit">🚚<b>Egypt-wide shipping</b><span>Delivery options available</span></div><div class="benefit">💻<b>Tech essentials</b><span>For work, study and business</span></div><div class="benefit">📦<b>Easy ordering</b><span>Review your order before confirming</span></div></div>
+ <section id="products">
+  <div class="section-head"><div><h2>Explore our products</h2><p>Choose your accessories and add them to your order.</p></div><span class="pill">DEMO INVENTORY</span></div>
+  <div class="filters" id="filters"><button class="filter active" data-filter="All">All products</button><button class="filter" data-filter="Stands">Laptop stands</button><button class="filter" data-filter="Mice">Mice</button><button class="filter" data-filter="Mousepads">Mouse pads</button><button class="filter" data-filter="Other">Other</button></div>
+  <div class="products" id="productGrid"></div>
+ </section>
+ <section id="checkout">
+  <div class="section-head"><div><h2>Checkout & Shipping</h2><p>Enter your delivery information and review your order.</p></div><span class="pill">ORDER DETAILS</span></div>
+  <div class="checkout-grid">
+   <div class="panel"><h3>01. Customer information</h3><form id="customerForm" class="form-grid">
+    <div class="field-wrap full"><label for="customerName">Customer name *</label><input class="field" id="customerName" placeholder="Enter your full name" required></div>
+    <div class="field-wrap full"><label for="phone">Phone number *</label><input class="field" id="phone" type="tel" placeholder="01XXXXXXXXX" required></div>
+    <div class="field-wrap full"><label for="city">Governorate / City *</label><select class="field" id="city" required><option value="">Select your city</option><option>Kafr El-Sheikh</option><option>El-Mansoura</option><option>Cairo</option><option>Giza</option><option>Alexandria</option><option>Damietta</option><option>Other Egypt</option></select></div>
+    <div class="field-wrap full"><label for="address">Full address *</label><textarea class="field" id="address" rows="2" placeholder="Street, building, floor, apartment..." required></textarea></div>
+    <div class="field-wrap full"><label for="notes">Additional notes</label><input class="field" id="notes" placeholder="Optional delivery instructions"></div>
+   </form></div>
+   <div class="panel"><h3>02. Order summary</h3><div class="cart-items" id="cartItems"><div class="cart-empty">Your order is empty.<br>Add products to get started.</div></div>
+    <div class="summary"><div class="summary-line"><span class="muted">Subtotal</span><b id="subtotal">EGP 0</b></div><div class="summary-line"><span class="muted">Shipping fee</span><span class="muted">To be confirmed</span></div><div class="summary-line total"><span>Total excluding shipping</span><span id="total">EGP 0</span></div></div>
+    <div class="shipping-note">🚚 Shipping is available across Egypt. Delivery fees and timing must be confirmed by the store before dispatch.</div>
+    <button class="btn btn-primary" style="width:100%" id="placeOrder" disabled>Confirm & place order</button><div class="message" id="checkoutMessage" aria-live="polite"></div>
+   </div>
+  </div>
+ </section>
+ <section id="orders">
+  <div class="section-head"><div><h2>Invoices & My Orders</h2><p>Review or print invoices generated during this browser session.</p></div></div>
+  <div class="orders-grid">
+   <div class="panel"><h3>Latest invoice</h3><div id="invoice"><div class="cart-empty">Your invoice will appear here after placing an order.</div></div><button class="btn btn-light" id="printInvoiceBtn" style="display:none;width:100%;margin-top:12px" onclick="window.print()">Print invoice</button></div>
+   <div class="panel"><h3>Order history <span class="pill" id="orderCount">0 orders</span></h3><div id="orderHistory" class="cart-empty">No orders yet.</div></div>
+  </div>
+ </section>
+ <section><div class="panel"><h3>Store information</h3><div class="benefits" style="margin:0"><div>📦 <b>Delivery</b><span>Across Egypt</span></div><div>📍 <b>Local areas</b><span>Kafr El-Sheikh & El-Mansoura</span></div><div>☎️ <b>Customer support</b><span>Contact details to be configured</span></div></div></div></section>
+</main>
+<footer class="footer"><div class="container footer-row"><div><strong>MSD STORE</strong><br><small>Computer & Laptop Accessories</small></div><div>Shipping across Egypt<br><small>Delivery fees confirmed when ordering</small></div><div>© <span id="year"></span> MSD STORE</div></div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const products=[
+{id:1,name:"Adjustable Laptop Stand",category:"Stands",price:135,stock:6,icon:"💻",desc:"Ergonomic desk setup"},
+{id:2,name:"Wireless Rechargeable Mouse",category:"Mice",price:120,stock:8,icon:"🖱️",desc:"Wireless connectivity"},
+{id:3,name:"RGB Wired Gaming Mouse",category:"Mice",price:95,stock:5,icon:"🎮",desc:"Wired desktop mouse"},
+{id:4,name:"Basic Mouse Pad",category:"Mousepads",price:45,stock:12,icon:"🟫",desc:"Everyday desk essential"},
+{id:5,name:"USB-C Hub",category:"Other",price:250,stock:4,icon:"🔌",desc:"Expand your connections"},
+{id:6,name:"Laptop Stand + Mouse Bundle",category:"Stands",price:235,stock:3,icon:"📦",desc:"A convenient setup bundle"},
+{id:7,name:"Extended Desk Mat",category:"Mousepads",price:110,stock:7,icon:"🖥️",desc:"More room for your setup"},
+{id:8,name:"USB Wired Mouse",category:"Mice",price:65,stock:10,icon:"🖱️",desc:"Simple plug-and-play"}
+];
+const $=id=>document.getElementById(id), money=n=>"EGP "+n.toLocaleString("en-US");
+let cart={},orders=[],filter="All",latestInvoice=null;
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2200)}
+function renderProducts(){
+ $("productGrid").innerHTML=products.filter(p=>filter==="All"||p.category===filter).map(p=>`
+ <article class="product"><div class="product-art"><span class="pill">${p.category}</span>${p.icon}</div><div class="product-body"><h3>${p.name}</h3><div class="desc">${p.desc}</div><div class="price">${money(p.price)}</div><div class="stock ${p.stock<=2?"low":""}">${p.stock?`${p.stock} available in stock`:"Out of stock"}</div><button class="btn btn-primary" data-add="${p.id}" ${p.stock===0?"disabled":""}>＋ Add to order</button></div></article>`).join("");
+}
+function renderCart(){
+ const entries=Object.entries(cart).filter(([,q])=>q>0);let subtotal=0;
+ if(!entries.length){$("cartItems").innerHTML='<div class="cart-empty">Your order is empty.<br>Add products to get started.</div>'}
+ else $("cartItems").innerHTML=entries.map(([id,q])=>{const p=products.find(x=>x.id===+id);subtotal+=p.price*q;return `<div class="cart-line"><div style="min-width:0"><b>${p.name}</b><small>${money(p.price)} × ${q}</small></div><div class="qty"><button data-minus="${id}" aria-label="Decrease quantity">−</button><b>${q}</b><button data-plus="${id}" aria-label="Increase quantity" ${q>=p.stock?"disabled":""}>+</button><button class="remove" data-remove="${id}" aria-label="Remove item">×</button></div></div>`}).join("");
+ $("subtotal").textContent=money(subtotal);$("total").textContent=money(subtotal);$("placeOrder").disabled=!entries.length;
+}
+function renderHistory(){
+ $("orderCount").textContent=orders.length+" orders";
+ $("orderHistory").innerHTML=orders.length?orders.slice().reverse().map(o=>`<button class="history-item" data-view="${o.id}"><span><b>${o.id}</b><small>${o.date}</small></span><span style="text-align:right"><b>${money(o.total)}</b><small class="status">Placed ✓</small></span></button>`).join(""):'<div class="cart-empty">No orders yet.</div>';
+}
+function renderInvoice(o){
+ latestInvoice=o;
+ $("invoice").innerHTML=`<div class="receipt" id="printableInvoice"><div class="receipt-head"><div><b style="font-size:19px">MSD STORE</b><div class="muted" style="font-size:11px">Customer invoice</div></div><span class="pill">ORDER PLACED</span></div><hr><div class="receipt-row"><span class="muted">Invoice number</span><b>${o.id}</b></div><div class="receipt-row"><span class="muted">Date</span><b>${o.date}</b></div><div class="receipt-row"><span class="muted">Customer</span><b>${escapeHTML(o.name)}</b></div><div class="receipt-row"><span class="muted">Phone</span><b>${escapeHTML(o.phone)}</b></div><div class="receipt-row"><span class="muted">City</span><b>${escapeHTML(o.city)}</b></div><div class="receipt-row"><span class="muted">Address</span><span>${escapeHTML(o.address)}</span></div><hr><b style="font-size:12px">ORDER ITEMS</b>${o.items.map(i=>`<div class="receipt-row"><span>${escapeHTML(i.name)} × ${i.qty}</span><b>${money(i.price*i.qty)}</b></div>`).join("")}<hr><div class="receipt-row"><span>Subtotal</span><b>${money(o.total)}</b></div><div class="receipt-row"><span>Shipping</span><b>To be confirmed</b></div><div class="receipt-row" style="font-size:16px;font-weight:850"><span>Total</span><b>${money(o.total)}</b></div><hr><div class="muted" style="font-size:11px">Thank you for shopping with MSD STORE.</div></div>`;
+ $("printInvoiceBtn").style.display="block";
+}
+function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+$("filters").addEventListener("click",e=>{const b=e.target.closest("[data-filter]");if(!b)return;filter=b.dataset.filter;document.querySelectorAll(".filter").forEach(x=>x.classList.toggle("active",x===b));renderProducts()});
+$("productGrid").addEventListener("click",e=>{const b=e.target.closest("[data-add]");if(!b)return;const id=+b.dataset.add,p=products.find(x=>x.id===id);if((cart[id]||0)<p.stock){cart[id]=(cart[id]||0)+1;renderCart();toast("Added to your order")}});
+$("cartItems").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const id=+(b.dataset.plus||b.dataset.minus||b.dataset.remove);if(b.dataset.plus)cart[id]=Math.min(products.find(p=>p.id===id).stock,(cart[id]||0)+1);if(b.dataset.minus)cart[id]=Math.max(0,(cart[id]||0)-1);if(b.dataset.remove)delete cart[id];renderCart()});
+$("customerName").addEventListener("input",()=>{$("userLabel").textContent=$("customerName").value.trim()||"Guest"});
+$("city").addEventListener("change",()=>{$("locationLabel").textContent=$("city").value||"Not selected"});
+$("placeOrder").addEventListener("click",()=>{
+ const name=$("customerName").value.trim(),phone=$("phone").value.trim(),city=$("city").value,address=$("address").value.trim(),msg=$("checkoutMessage");
+ if(!name||!phone||!city||!address){msg.style.color="#c43d3d";msg.textContent="Please complete your name, phone, city and full address.";return}
+ if(!/^01[0125][0-9]{8}$/.test(phone)){msg.style.color="#c43d3d";msg.textContent="Enter a valid Egyptian mobile number (11 digits).";return}
+ const items=Object.entries(cart).filter(([,q])=>q>0).map(([id,q])=>{const p=products.find(x=>x.id===+id);return{id:p.id,name:p.name,qty:q,price:p.price}});
+ if(!items.length){msg.textContent="Add at least one product first.";return}
+ if(items.some(i=>i.qty>products.find(p=>p.id===i.id).stock)){msg.textContent="Stock changed. Please review your cart.";return}
+ const total=items.reduce((s,i)=>s+i.qty*i.price,0);
+ const order={id:"MSD-"+String(orders.length+1).padStart(4,"0"),date:new Date().toLocaleString(),name,phone,city,address,notes:$("notes").value,items,total};
+ items.forEach(i=>products.find(p=>p.id===i.id).stock-=i.qty);
+ orders.push(order);cart={};renderProducts();renderCart();renderHistory();renderInvoice(order);
+ msg.style.color="#16834a";msg.textContent="Order placed successfully! Your invoice has been generated.";toast("Order placed successfully");
+ $("orders").scrollIntoView({behavior:"smooth"});
+});
+$("orderHistory").addEventListener("click",e=>{const b=e.target.closest("[data-view]");if(!b)return;const o=orders.find(x=>x.id===b.dataset.view);if(o)renderInvoice(o)});
+$("year").textContent=new Date().getFullYear();
+renderProducts();renderCart();renderHistory();
+</script>
+</body>
+</html>
